@@ -7,7 +7,7 @@
 **Ma version simplifiée :**
 ```java
 public static boolean estPositif(int n) {
-    
+	return n>=0
 }
 ```
 
@@ -20,7 +20,7 @@ public static boolean estPositif(int n) {
 **Ma version simplifiée :**
 ```java
 public static int valeurAbsolue(int n) {
-    
+	return n>0? n:n*-1
 }
 ```
 
@@ -33,7 +33,7 @@ public static int valeurAbsolue(int n) {
 **Ma version simplifiée :**
 ```java
 public static boolean estPair(int n) {
-    
+	return n%2==0?true:false
 }
 ```
 
@@ -46,7 +46,11 @@ public static boolean estPair(int n) {
 **Ma version simplifiée :**
 ```java
 public static int max(int a, int b) {
-    
+    if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
 }
 ```
 
@@ -59,6 +63,12 @@ public static int max(int a, int b) {
 **Ma version simplifiée :**
 ```java
 public static String signe(int n) {
-    
+    if (n > 0) {
+		return "positif";
+	} else if (n < 0) {
+		return "negatif";
+	} else {
+		return "zero";
+	}
 }
 ```
